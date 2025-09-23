@@ -1,5 +1,4 @@
-// src/services/authServices.ts
-import api from "../api/api"; // your axios instance
+import api from "../api/api"; 
 import type { LoginResponse, RegisterResponse } from "../types/auth.types";
 
 // LOGIN
