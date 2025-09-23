@@ -12,6 +12,17 @@ Built with **React + Vite + Tailwind CSS** on the frontend and **Node.js + Expre
 
 ---
 
+## 🔑 Demo Credentials
+
+For testing the admin dashboard, you can use:
+
+- **Admin Email:** `admin2@example.com`  
+- **Password:** `Password@123`  
+
+*(Log in with these credentials to access admin-only features like deleting movies and comments.)*
+
+---
+
 ## 🖥️ Local Development
 
 ### Backend
